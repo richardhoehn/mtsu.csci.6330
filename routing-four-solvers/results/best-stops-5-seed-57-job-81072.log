@@ -1,0 +1,43 @@
+2026-11-10T17:54:57Z INFO Run db8d8b75-4354-40d6-bd54-53e1b8a2c5db: Sequential, Parallel, ParallelLocalBB, Cooperative
+2026-11-10T17:54:57Z INFO Expected 20 results. CSV: /projects/rhoehn/CSCI-6330/full-test/results/four-searches-20261110T175039Z-1945347/best-stops-5-seed-57-job-81072.csv
+2026-11-10T17:54:57Z INFO START ParallelLocalBB stops=5 seed=57 repeat=0
+2026-11-10T17:54:57Z INFO DONE ParallelLocalBB stops=5 seed=57 repeat=0 profit=10485.48 time=0.197004s nodes=310 [1/20]
+2026-11-10T17:54:57Z INFO START Cooperative stops=5 seed=57 repeat=0
+2026-11-10T17:54:57Z INFO DONE Cooperative stops=5 seed=57 repeat=0 profit=10485.48 time=0.207015s nodes=214 [2/20]
+2026-11-10T17:54:57Z INFO START Parallel stops=5 seed=57 repeat=0
+2026-11-10T17:54:57Z INFO DONE Parallel stops=5 seed=57 repeat=0 profit=10485.48 time=0.183504s nodes=326 [3/20]
+2026-11-10T17:54:57Z INFO START Sequential stops=5 seed=57 repeat=0
+2026-11-10T17:54:57Z INFO DONE Sequential stops=5 seed=57 repeat=0 profit=10485.48 time=0.001433s nodes=326 [4/20]
+2026-11-10T17:54:57Z INFO START ParallelLocalBB stops=5 seed=57 repeat=1
+2026-11-10T17:54:58Z INFO DONE ParallelLocalBB stops=5 seed=57 repeat=1 profit=10485.48 time=0.185160s nodes=310 [5/20]
+2026-11-10T17:54:58Z INFO START Parallel stops=5 seed=57 repeat=1
+2026-11-10T17:54:58Z INFO DONE Parallel stops=5 seed=57 repeat=1 profit=10485.48 time=0.181238s nodes=326 [6/20]
+2026-11-10T17:54:58Z INFO START Sequential stops=5 seed=57 repeat=1
+2026-11-10T17:54:58Z INFO DONE Sequential stops=5 seed=57 repeat=1 profit=10485.48 time=0.001393s nodes=326 [7/20]
+2026-11-10T17:54:58Z INFO START Cooperative stops=5 seed=57 repeat=1
+2026-11-10T17:54:58Z INFO DONE Cooperative stops=5 seed=57 repeat=1 profit=10485.48 time=0.190953s nodes=214 [8/20]
+2026-11-10T17:54:58Z INFO START Cooperative stops=5 seed=57 repeat=2
+2026-11-10T17:54:58Z INFO DONE Cooperative stops=5 seed=57 repeat=2 profit=10485.48 time=0.193788s nodes=213 [9/20]
+2026-11-10T17:54:58Z INFO START ParallelLocalBB stops=5 seed=57 repeat=2
+2026-11-10T17:54:58Z INFO DONE ParallelLocalBB stops=5 seed=57 repeat=2 profit=10485.48 time=0.184117s nodes=310 [10/20]
+2026-11-10T17:54:58Z INFO START Parallel stops=5 seed=57 repeat=2
+2026-11-10T17:54:59Z INFO DONE Parallel stops=5 seed=57 repeat=2 profit=10485.48 time=0.180182s nodes=326 [11/20]
+2026-11-10T17:54:59Z INFO START Sequential stops=5 seed=57 repeat=2
+2026-11-10T17:54:59Z INFO DONE Sequential stops=5 seed=57 repeat=2 profit=10485.48 time=0.001379s nodes=326 [12/20]
+2026-11-10T17:54:59Z INFO START ParallelLocalBB stops=5 seed=57 repeat=3
+2026-11-10T17:54:59Z INFO DONE ParallelLocalBB stops=5 seed=57 repeat=3 profit=10485.48 time=0.182441s nodes=310 [13/20]
+2026-11-10T17:54:59Z INFO START Parallel stops=5 seed=57 repeat=3
+2026-11-10T17:54:59Z INFO DONE Parallel stops=5 seed=57 repeat=3 profit=10485.48 time=0.181813s nodes=326 [14/20]
+2026-11-10T17:54:59Z INFO START Cooperative stops=5 seed=57 repeat=3
+2026-11-10T17:54:59Z INFO DONE Cooperative stops=5 seed=57 repeat=3 profit=10485.48 time=0.192340s nodes=214 [15/20]
+2026-11-10T17:54:59Z INFO START Sequential stops=5 seed=57 repeat=3
+2026-11-10T17:54:59Z INFO DONE Sequential stops=5 seed=57 repeat=3 profit=10485.48 time=0.001392s nodes=326 [16/20]
+2026-11-10T17:54:59Z INFO START ParallelLocalBB stops=5 seed=57 repeat=4
+2026-11-10T17:54:59Z INFO DONE ParallelLocalBB stops=5 seed=57 repeat=4 profit=10485.48 time=0.182980s nodes=310 [17/20]
+2026-11-10T17:54:59Z INFO START Parallel stops=5 seed=57 repeat=4
+2026-11-10T17:55:00Z INFO DONE Parallel stops=5 seed=57 repeat=4 profit=10485.48 time=0.177745s nodes=326 [18/20]
+2026-11-10T17:55:00Z INFO START Sequential stops=5 seed=57 repeat=4
+2026-11-10T17:55:00Z INFO DONE Sequential stops=5 seed=57 repeat=4 profit=10485.48 time=0.001367s nodes=326 [19/20]
+2026-11-10T17:55:00Z INFO START Cooperative stops=5 seed=57 repeat=4
+2026-11-10T17:55:00Z INFO DONE Cooperative stops=5 seed=57 repeat=4 profit=10485.48 time=0.186595s nodes=214 [20/20]
+2026-11-10T17:55:00Z INFO Run completed: 20 successful results; 0 failures.

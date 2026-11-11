@@ -1,0 +1,43 @@
+2026-11-10T22:19:57Z INFO Run 4da9c431-c456-4214-b776-1408d6afaaca: Sequential, Parallel, ParallelLocalBB, Cooperative
+2026-11-10T22:19:57Z INFO Expected 20 results. CSV: /projects/rhoehn/CSCI-6330/full-test/results/four-searches-20261110T175039Z-1945347/best-stops-13-seed-82-job-81905.csv
+2026-11-10T22:19:57Z INFO START ParallelLocalBB stops=13 seed=82 repeat=0
+2026-11-10T22:20:05Z INFO DONE ParallelLocalBB stops=13 seed=82 repeat=0 profit=26740.75 time=7.340470s nodes=8600493 [1/20]
+2026-11-10T22:20:05Z INFO START Cooperative stops=13 seed=82 repeat=0
+2026-11-10T22:20:11Z INFO DONE Cooperative stops=13 seed=82 repeat=0 profit=26740.75 time=6.735818s nodes=6987666 [2/20]
+2026-11-10T22:20:11Z INFO START Parallel stops=13 seed=82 repeat=0
+2026-11-10T22:20:45Z INFO DONE Parallel stops=13 seed=82 repeat=0 profit=26740.75 time=33.473625s nodes=64265898 [3/20]
+2026-11-10T22:20:45Z INFO START Sequential stops=13 seed=82 repeat=0
+2026-11-10T22:24:49Z INFO DONE Sequential stops=13 seed=82 repeat=0 profit=26740.75 time=243.894892s nodes=64265898 [4/20]
+2026-11-10T22:24:49Z INFO START ParallelLocalBB stops=13 seed=82 repeat=1
+2026-11-10T22:24:56Z INFO DONE ParallelLocalBB stops=13 seed=82 repeat=1 profit=26740.75 time=7.376763s nodes=8600493 [5/20]
+2026-11-10T22:24:56Z INFO START Parallel stops=13 seed=82 repeat=1
+2026-11-10T22:25:29Z INFO DONE Parallel stops=13 seed=82 repeat=1 profit=26740.75 time=32.934000s nodes=64265898 [6/20]
+2026-11-10T22:25:29Z INFO START Sequential stops=13 seed=82 repeat=1
+2026-11-10T22:29:32Z INFO DONE Sequential stops=13 seed=82 repeat=1 profit=26740.75 time=242.665220s nodes=64265898 [7/20]
+2026-11-10T22:29:32Z INFO START Cooperative stops=13 seed=82 repeat=1
+2026-11-10T22:29:39Z INFO DONE Cooperative stops=13 seed=82 repeat=1 profit=26740.75 time=6.730627s nodes=6988354 [8/20]
+2026-11-10T22:29:39Z INFO START Cooperative stops=13 seed=82 repeat=2
+2026-11-10T22:29:45Z INFO DONE Cooperative stops=13 seed=82 repeat=2 profit=26740.75 time=6.753516s nodes=6987601 [9/20]
+2026-11-10T22:29:45Z INFO START ParallelLocalBB stops=13 seed=82 repeat=2
+2026-11-10T22:29:53Z INFO DONE ParallelLocalBB stops=13 seed=82 repeat=2 profit=26740.75 time=7.317618s nodes=8600493 [10/20]
+2026-11-10T22:29:53Z INFO START Parallel stops=13 seed=82 repeat=2
+2026-11-10T22:30:26Z INFO DONE Parallel stops=13 seed=82 repeat=2 profit=26740.75 time=32.947953s nodes=64265898 [11/20]
+2026-11-10T22:30:26Z INFO START Sequential stops=13 seed=82 repeat=2
+2026-11-10T22:34:29Z INFO DONE Sequential stops=13 seed=82 repeat=2 profit=26740.75 time=243.653508s nodes=64265898 [12/20]
+2026-11-10T22:34:29Z INFO START ParallelLocalBB stops=13 seed=82 repeat=3
+2026-11-10T22:34:37Z INFO DONE ParallelLocalBB stops=13 seed=82 repeat=3 profit=26740.75 time=7.360265s nodes=8600493 [13/20]
+2026-11-10T22:34:37Z INFO START Parallel stops=13 seed=82 repeat=3
+2026-11-10T22:35:09Z INFO DONE Parallel stops=13 seed=82 repeat=3 profit=26740.75 time=32.755380s nodes=64265898 [14/20]
+2026-11-10T22:35:09Z INFO START Cooperative stops=13 seed=82 repeat=3
+2026-11-10T22:35:16Z INFO DONE Cooperative stops=13 seed=82 repeat=3 profit=26740.75 time=6.790282s nodes=6988168 [15/20]
+2026-11-10T22:35:16Z INFO START Sequential stops=13 seed=82 repeat=3
+2026-11-10T22:39:20Z INFO DONE Sequential stops=13 seed=82 repeat=3 profit=26740.75 time=243.775070s nodes=64265898 [16/20]
+2026-11-10T22:39:20Z INFO START ParallelLocalBB stops=13 seed=82 repeat=4
+2026-11-10T22:39:27Z INFO DONE ParallelLocalBB stops=13 seed=82 repeat=4 profit=26740.75 time=7.367418s nodes=8600493 [17/20]
+2026-11-10T22:39:27Z INFO START Parallel stops=13 seed=82 repeat=4
+2026-11-10T22:40:01Z INFO DONE Parallel stops=13 seed=82 repeat=4 profit=26740.75 time=33.262452s nodes=64265898 [18/20]
+2026-11-10T22:40:01Z INFO START Sequential stops=13 seed=82 repeat=4
+2026-11-10T22:44:05Z INFO DONE Sequential stops=13 seed=82 repeat=4 profit=26740.75 time=244.141326s nodes=64265898 [19/20]
+2026-11-10T22:44:05Z INFO START Cooperative stops=13 seed=82 repeat=4
+2026-11-10T22:44:12Z INFO DONE Cooperative stops=13 seed=82 repeat=4 profit=26740.75 time=6.858217s nodes=6988677 [20/20]
+2026-11-10T22:44:12Z INFO Run completed: 20 successful results; 0 failures.

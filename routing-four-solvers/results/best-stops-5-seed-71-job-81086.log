@@ -1,0 +1,43 @@
+2026-11-10T17:55:57Z INFO Run a66af45a-c7f9-47a8-930a-03c5e430a424: Sequential, Parallel, ParallelLocalBB, Cooperative
+2026-11-10T17:55:57Z INFO Expected 20 results. CSV: /projects/rhoehn/CSCI-6330/full-test/results/four-searches-20261110T175039Z-1945347/best-stops-5-seed-71-job-81086.csv
+2026-11-10T17:55:57Z INFO START ParallelLocalBB stops=5 seed=71 repeat=0
+2026-11-10T17:55:57Z INFO DONE ParallelLocalBB stops=5 seed=71 repeat=0 profit=9451.36 time=0.194156s nodes=307 [1/20]
+2026-11-10T17:55:57Z INFO START Cooperative stops=5 seed=71 repeat=0
+2026-11-10T17:55:57Z INFO DONE Cooperative stops=5 seed=71 repeat=0 profit=9451.36 time=0.200173s nodes=241 [2/20]
+2026-11-10T17:55:57Z INFO START Parallel stops=5 seed=71 repeat=0
+2026-11-10T17:55:57Z INFO DONE Parallel stops=5 seed=71 repeat=0 profit=9451.36 time=0.186006s nodes=326 [3/20]
+2026-11-10T17:55:57Z INFO START Sequential stops=5 seed=71 repeat=0
+2026-11-10T17:55:57Z INFO DONE Sequential stops=5 seed=71 repeat=0 profit=9451.36 time=0.001404s nodes=326 [4/20]
+2026-11-10T17:55:57Z INFO START ParallelLocalBB stops=5 seed=71 repeat=1
+2026-11-10T17:55:58Z INFO DONE ParallelLocalBB stops=5 seed=71 repeat=1 profit=9451.36 time=0.187364s nodes=307 [5/20]
+2026-11-10T17:55:58Z INFO START Parallel stops=5 seed=71 repeat=1
+2026-11-10T17:55:58Z INFO DONE Parallel stops=5 seed=71 repeat=1 profit=9451.36 time=0.185295s nodes=326 [6/20]
+2026-11-10T17:55:58Z INFO START Sequential stops=5 seed=71 repeat=1
+2026-11-10T17:55:58Z INFO DONE Sequential stops=5 seed=71 repeat=1 profit=9451.36 time=0.001435s nodes=326 [7/20]
+2026-11-10T17:55:58Z INFO START Cooperative stops=5 seed=71 repeat=1
+2026-11-10T17:55:58Z INFO DONE Cooperative stops=5 seed=71 repeat=1 profit=9451.36 time=0.193165s nodes=241 [8/20]
+2026-11-10T17:55:58Z INFO START Cooperative stops=5 seed=71 repeat=2
+2026-11-10T17:55:58Z INFO DONE Cooperative stops=5 seed=71 repeat=2 profit=9451.36 time=0.191504s nodes=241 [9/20]
+2026-11-10T17:55:58Z INFO START ParallelLocalBB stops=5 seed=71 repeat=2
+2026-11-10T17:55:58Z INFO DONE ParallelLocalBB stops=5 seed=71 repeat=2 profit=9451.36 time=0.184167s nodes=307 [10/20]
+2026-11-10T17:55:58Z INFO START Parallel stops=5 seed=71 repeat=2
+2026-11-10T17:55:59Z INFO DONE Parallel stops=5 seed=71 repeat=2 profit=9451.36 time=0.182352s nodes=326 [11/20]
+2026-11-10T17:55:59Z INFO START Sequential stops=5 seed=71 repeat=2
+2026-11-10T17:55:59Z INFO DONE Sequential stops=5 seed=71 repeat=2 profit=9451.36 time=0.001378s nodes=326 [12/20]
+2026-11-10T17:55:59Z INFO START ParallelLocalBB stops=5 seed=71 repeat=3
+2026-11-10T17:55:59Z INFO DONE ParallelLocalBB stops=5 seed=71 repeat=3 profit=9451.36 time=0.182663s nodes=307 [13/20]
+2026-11-10T17:55:59Z INFO START Parallel stops=5 seed=71 repeat=3
+2026-11-10T17:55:59Z INFO DONE Parallel stops=5 seed=71 repeat=3 profit=9451.36 time=0.183673s nodes=326 [14/20]
+2026-11-10T17:55:59Z INFO START Cooperative stops=5 seed=71 repeat=3
+2026-11-10T17:55:59Z INFO DONE Cooperative stops=5 seed=71 repeat=3 profit=9451.36 time=0.188680s nodes=241 [15/20]
+2026-11-10T17:55:59Z INFO START Sequential stops=5 seed=71 repeat=3
+2026-11-10T17:55:59Z INFO DONE Sequential stops=5 seed=71 repeat=3 profit=9451.36 time=0.001430s nodes=326 [16/20]
+2026-11-10T17:55:59Z INFO START ParallelLocalBB stops=5 seed=71 repeat=4
+2026-11-10T17:55:59Z INFO DONE ParallelLocalBB stops=5 seed=71 repeat=4 profit=9451.36 time=0.178645s nodes=307 [17/20]
+2026-11-10T17:55:59Z INFO START Parallel stops=5 seed=71 repeat=4
+2026-11-10T17:56:00Z INFO DONE Parallel stops=5 seed=71 repeat=4 profit=9451.36 time=0.181337s nodes=326 [18/20]
+2026-11-10T17:56:00Z INFO START Sequential stops=5 seed=71 repeat=4
+2026-11-10T17:56:00Z INFO DONE Sequential stops=5 seed=71 repeat=4 profit=9451.36 time=0.001395s nodes=326 [19/20]
+2026-11-10T17:56:00Z INFO START Cooperative stops=5 seed=71 repeat=4
+2026-11-10T17:56:00Z INFO DONE Cooperative stops=5 seed=71 repeat=4 profit=9451.36 time=0.188264s nodes=241 [20/20]
+2026-11-10T17:56:00Z INFO Run completed: 20 successful results; 0 failures.

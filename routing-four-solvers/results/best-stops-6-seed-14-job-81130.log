@@ -1,0 +1,43 @@
+2026-11-10T17:59:28Z INFO Run 0b26858d-1261-4d81-9554-749ac4f24f11: Sequential, Parallel, ParallelLocalBB, Cooperative
+2026-11-10T17:59:28Z INFO Expected 20 results. CSV: /projects/rhoehn/CSCI-6330/full-test/results/four-searches-20261110T175039Z-1945347/best-stops-6-seed-14-job-81130.csv
+2026-11-10T17:59:28Z INFO START ParallelLocalBB stops=6 seed=14 repeat=0
+2026-11-10T17:59:28Z INFO DONE ParallelLocalBB stops=6 seed=14 repeat=0 profit=11521.28 time=0.178020s nodes=1751 [1/20]
+2026-11-10T17:59:28Z INFO START Cooperative stops=6 seed=14 repeat=0
+2026-11-10T17:59:28Z INFO DONE Cooperative stops=6 seed=14 repeat=0 profit=11521.28 time=0.191129s nodes=822 [2/20]
+2026-11-10T17:59:28Z INFO START Parallel stops=6 seed=14 repeat=0
+2026-11-10T17:59:28Z INFO DONE Parallel stops=6 seed=14 repeat=0 profit=11521.28 time=0.175021s nodes=1957 [3/20]
+2026-11-10T17:59:28Z INFO START Sequential stops=6 seed=14 repeat=0
+2026-11-10T17:59:28Z INFO DONE Sequential stops=6 seed=14 repeat=0 profit=11521.28 time=0.006829s nodes=1957 [4/20]
+2026-11-10T17:59:28Z INFO START ParallelLocalBB stops=6 seed=14 repeat=1
+2026-11-10T17:59:28Z INFO DONE ParallelLocalBB stops=6 seed=14 repeat=1 profit=11521.28 time=0.167373s nodes=1751 [5/20]
+2026-11-10T17:59:28Z INFO START Parallel stops=6 seed=14 repeat=1
+2026-11-10T17:59:29Z INFO DONE Parallel stops=6 seed=14 repeat=1 profit=11521.28 time=0.167461s nodes=1957 [6/20]
+2026-11-10T17:59:29Z INFO START Sequential stops=6 seed=14 repeat=1
+2026-11-10T17:59:29Z INFO DONE Sequential stops=6 seed=14 repeat=1 profit=11521.28 time=0.006665s nodes=1957 [7/20]
+2026-11-10T17:59:29Z INFO START Cooperative stops=6 seed=14 repeat=1
+2026-11-10T17:59:29Z INFO DONE Cooperative stops=6 seed=14 repeat=1 profit=11521.28 time=0.171809s nodes=830 [8/20]
+2026-11-10T17:59:29Z INFO START Cooperative stops=6 seed=14 repeat=2
+2026-11-10T17:59:29Z INFO DONE Cooperative stops=6 seed=14 repeat=2 profit=11521.28 time=0.173986s nodes=822 [9/20]
+2026-11-10T17:59:29Z INFO START ParallelLocalBB stops=6 seed=14 repeat=2
+2026-11-10T17:59:29Z INFO DONE ParallelLocalBB stops=6 seed=14 repeat=2 profit=11521.28 time=0.169709s nodes=1751 [10/20]
+2026-11-10T17:59:29Z INFO START Parallel stops=6 seed=14 repeat=2
+2026-11-10T17:59:29Z INFO DONE Parallel stops=6 seed=14 repeat=2 profit=11521.28 time=0.166320s nodes=1957 [11/20]
+2026-11-10T17:59:29Z INFO START Sequential stops=6 seed=14 repeat=2
+2026-11-10T17:59:29Z INFO DONE Sequential stops=6 seed=14 repeat=2 profit=11521.28 time=0.006896s nodes=1957 [12/20]
+2026-11-10T17:59:29Z INFO START ParallelLocalBB stops=6 seed=14 repeat=3
+2026-11-10T17:59:29Z INFO DONE ParallelLocalBB stops=6 seed=14 repeat=3 profit=11521.28 time=0.169077s nodes=1751 [13/20]
+2026-11-10T17:59:29Z INFO START Parallel stops=6 seed=14 repeat=3
+2026-11-10T17:59:30Z INFO DONE Parallel stops=6 seed=14 repeat=3 profit=11521.28 time=0.168077s nodes=1957 [14/20]
+2026-11-10T17:59:30Z INFO START Cooperative stops=6 seed=14 repeat=3
+2026-11-10T17:59:30Z INFO DONE Cooperative stops=6 seed=14 repeat=3 profit=11521.28 time=0.177141s nodes=830 [15/20]
+2026-11-10T17:59:30Z INFO START Sequential stops=6 seed=14 repeat=3
+2026-11-10T17:59:30Z INFO DONE Sequential stops=6 seed=14 repeat=3 profit=11521.28 time=0.006737s nodes=1957 [16/20]
+2026-11-10T17:59:30Z INFO START ParallelLocalBB stops=6 seed=14 repeat=4
+2026-11-10T17:59:30Z INFO DONE ParallelLocalBB stops=6 seed=14 repeat=4 profit=11521.28 time=0.165940s nodes=1751 [17/20]
+2026-11-10T17:59:30Z INFO START Parallel stops=6 seed=14 repeat=4
+2026-11-10T17:59:30Z INFO DONE Parallel stops=6 seed=14 repeat=4 profit=11521.28 time=0.165153s nodes=1957 [18/20]
+2026-11-10T17:59:30Z INFO START Sequential stops=6 seed=14 repeat=4
+2026-11-10T17:59:30Z INFO DONE Sequential stops=6 seed=14 repeat=4 profit=11521.28 time=0.006824s nodes=1957 [19/20]
+2026-11-10T17:59:30Z INFO START Cooperative stops=6 seed=14 repeat=4
+2026-11-10T17:59:30Z INFO DONE Cooperative stops=6 seed=14 repeat=4 profit=11521.28 time=0.174626s nodes=822 [20/20]
+2026-11-10T17:59:30Z INFO Run completed: 20 successful results; 0 failures.
