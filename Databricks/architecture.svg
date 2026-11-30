@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 1492" width="1020" height="1492" role="img" aria-labelledby="title desc">
+  <title id="title">Databricks workspace and SAMHSA data pipeline</title>
+  <desc id="desc">The two public SAMHSA ZIP archives are outside Databricks. Inside Databricks Free Edition, Workspace contains the serverless notebook. Catalog contains the workspace catalog, default schema, csci6330 volume, and csci6330_state_comparison Delta table. The notebook validates and joins the data, publishes 51 rows to the Delta table, then reads the table to display two plots and write the PNGs to the volume's figures folder.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5L0 7Z" fill="#43647b"/>
+    </marker>
+    <marker id="fallback-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0L7 3.5L0 7Z" fill="#916023"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, sans-serif; fill: #173047; }
+      .title { font-size: 33px; font-weight: 720; }
+      .heading { font-size: 24px; font-weight: 700; }
+      .card-title { font-size: 21px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 720; letter-spacing: 1px; }
+      .body { font-size: 17px; fill: #3b5670; }
+      .note { font-size: 15px; fill: #3b5670; }
+      .fallback-note { font-size: 15px; font-weight: 650; fill: #7d521e; }
+      .mono { font-family: ui-monospace, Menlo, monospace; font-size: 13.5px; }
+      .card { fill: #fff; stroke: #a9bfce; stroke-width: 1.2; }
+      .flow { fill: none; stroke: #43647b; stroke-width: 2.3; marker-end: url(#arrow); }
+      .fallback { fill: none; stroke: #916023; stroke-width: 2.2; stroke-dasharray: 6 5; marker-end: url(#fallback-arrow); }
+    </style>
+  </defs>
+
+  <rect width="1020" height="1492" rx="18" fill="#f6f8fa"/>
+  <text x="28" y="48" class="title">SAMHSA data pipeline in Databricks</text>
+  <text x="29" y="81" class="label">OUTSIDE DATABRICKS · PUBLIC SOURCE ARCHIVES</text>
+
+  <rect x="29" y="95" width="465" height="81" rx="11" class="card"/>
+  <text x="48" y="126" class="card-title">N-SUMHSS facility survey</text>
+  <text x="48" y="152" class="body">2024 public-use ZIP · 27,957 facility records</text>
+  <rect x="514" y="95" width="477" height="81" rx="11" class="card"/>
+  <text x="533" y="126" class="card-title">NSDUH population survey</text>
+  <text x="533" y="152" class="body">2024 state prevalence ZIP · adult treatment, Table 37</text>
+
+  <rect x="24" y="236" width="972" height="1229" rx="15" fill="#e8f1f7" stroke="#8fa9bd" stroke-width="1.4"/>
+  <text x="46" y="272" class="heading">Databricks Free Edition workspace</text>
+
+  <rect x="44" y="291" width="573" height="1151" rx="12" fill="#eff6fb" stroke="#afc4d4"/>
+  <text x="62" y="326" class="heading">Workspace</text>
+  <rect x="63" y="343" width="535" height="70" rx="9" fill="#dcebf6" stroke="#aec4d5"/>
+  <text x="79" y="370" class="card-title">CSCI-6330-Databricks-Project notebook</text>
+  <text x="79" y="394" class="body">Serverless compute · Run all or run as a Lakeflow Job</text>
+
+  <rect x="684" y="291" width="292" height="1151" rx="12" fill="#f3f7f6" stroke="#a5bdb7"/>
+  <text x="704" y="326" class="heading">Catalog <tspan class="body">· Unity Catalog</tspan></text>
+  <rect x="703" y="343" width="253" height="70" rx="9" fill="#dfede8" stroke="#aec8c0"/>
+  <text x="719" y="370" class="body">Catalog <tspan font-weight="700">workspace</tspan></text>
+  <text x="719" y="394" class="body">Schema <tspan font-weight="700">default</tspan></text>
+  <rect x="703" y="432" width="253" height="749" rx="9" fill="none" stroke="#afc6bf" stroke-dasharray="4 5"/>
+  <text x="718" y="455" class="label">OBJECTS IN THIS SCHEMA</text>
+
+  <rect x="63" y="480" width="535" height="101" rx="9" class="card"/>
+  <text x="79" y="511" class="card-title">1 · Retrieve each ZIP</text>
+  <text x="79" y="537" class="body">Auto tries HTTPS, then checks the staged copy.</text>
+  <text x="79" y="561" class="body">Online requires HTTPS. Staged reads the volume directly.</text>
+
+  <rect x="716" y="480" width="227" height="114" rx="9" fill="#fff8ed" stroke="#c9aa83"/>
+  <text x="731" y="510" class="card-title">csci6330 volume</text>
+  <text x="731" y="535" class="body">Staged source ZIPs</text>
+  <text x="731" y="559" class="note">/Volumes/workspace/default/</text>
+  <text x="731" y="579" class="note">csci6330/</text>
+
+  <rect x="63" y="612" width="535" height="112" rx="9" class="card"/>
+  <text x="79" y="643" class="card-title">2 · Extract and validate both CSVs</text>
+  <text x="79" y="670" class="body">N-SUMHSS: check required fields and all 27,957 records.</text>
+  <text x="79" y="693" class="body">NSDUH: check 51 unique estimates and interval bounds.</text>
+  <text x="79" y="714" class="note">Log the archive source, CSV member, row count, and SHA-256.</text>
+
+  <rect x="63" y="756" width="535" height="105" rx="9" class="card"/>
+  <text x="79" y="787" class="card-title">3 · Aggregate facility data with Spark</text>
+  <text x="79" y="814" class="body">Keep 14,882 mental health or mixed-focus facility records.</text>
+  <text x="79" y="838" class="body">Count yes/no answers by state for each practice.</text>
+
+  <rect x="63" y="893" width="535" height="105" rx="9" class="card"/>
+  <text x="79" y="924" class="card-title">4 · Join the two surveys by state code</text>
+  <text x="79" y="951" class="body">Broadcast the small NSDUH adult treatment lookup.</text>
+  <text x="79" y="975" class="body">Require 51 matches across all 50 states and D.C.</text>
+
+  <rect x="63" y="1030" width="535" height="101" rx="9" class="card"/>
+  <text x="79" y="1061" class="card-title">5 · Publish the validated snapshot</text>
+  <text x="79" y="1088" class="body">Write the 2024 results as a managed Delta table.</text>
+  <text x="79" y="1112" class="body">A successful rerun replaces the snapshot.</text>
+
+  <rect x="716" y="1029" width="227" height="124" rx="9" fill="#e0efe8" stroke="#a5bdb7"/>
+  <text x="731" y="1060" class="card-title">Managed Delta table</text>
+  <text x="731" y="1087" class="mono">csci6330_state_comparison</text>
+  <text x="731" y="1112" class="note">51 state or D.C. rows</text>
+  <text x="731" y="1134" class="note">Stored in workspace.default</text>
+
+  <rect x="63" y="1197" width="535" height="114" rx="9" fill="#e1edf6" stroke="#adc4d4"/>
+  <text x="79" y="1230" class="card-title">6 · Generate and display plots</text>
+  <text x="79" y="1257" class="body">Tennessee and neighbors, with treatment estimate intervals</text>
+  <text x="79" y="1283" class="body">Scatterplots for all 50 states and D.C.</text>
+
+  <rect x="703" y="1197" width="253" height="114" rx="9" fill="#e0efe8" stroke="#a5bdb7"/>
+  <text x="720" y="1230" class="card-title">Catalog or SQL Editor</text>
+  <text x="720" y="1257" class="body">Browse or query the</text>
+  <text x="720" y="1283" class="body">published results.</text>
+
+  <rect x="703" y="1327" width="253" height="96" rx="9" fill="#e0efe8" stroke="#a5bdb7"/>
+  <text x="720" y="1355" class="card-title">Downloadable PNGs</text>
+  <text x="720" y="1381" class="mono">csci6330/figures/</text>
+  <text x="720" y="1406" class="note">Output folder in the same volume</text>
+
+  <path d="M260 176V196H501M752 176V196H502" fill="none" stroke="#43647b" stroke-width="2.3"/>
+  <path d="M501 196H634V513H604" class="flow"/>
+  <text x="461" y="218" class="note">Direct HTTPS</text>
+
+  <path d="M635 225H984V526H948" class="fallback"/>
+  <text x="691" y="219" class="fallback-note">Upload both original ZIPs if needed</text>
+  <path d="M712 558H605" class="fallback"/>
+  <text x="617" y="546" class="fallback-note">Read ZIPs</text>
+
+  <path d="M330 419V474" class="flow"/>
+  <path d="M330 586V606" class="flow"/>
+  <path d="M330 729V750" class="flow"/>
+  <path d="M330 867V887" class="flow"/>
+  <path d="M330 1003V1024" class="flow"/>
+  <path d="M603 1082H709" class="flow"/>
+  <text x="623" y="1071" class="note">Publish</text>
+  <path d="M711 1139H650V1240H604" class="flow"/>
+  <text x="610" y="1172" class="note">Read</text>
+  <path d="M330 1317V1375H696" class="flow"/>
+  <text x="476" y="1364" class="note">Save two PNGs</text>
+  <path d="M830 1158V1191" class="flow"/>
+</svg>

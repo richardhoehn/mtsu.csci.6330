@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 350" width="1080" height="350" role="img" aria-labelledby="title desc">
+<title id="title">Spark partition and shuffle comparison</title>
+<desc id="desc">Both configurations read and filter the facility CSV. One partition gathers the rows and counts by state. Eight partitions redistribute rows, compute partial counts, then shuffle those counts by state before merging them.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#345872"/></marker></defs>
+<rect width="1080" height="350" rx="16" fill="#f4f7fa"/>
+<g font-family="system-ui, sans-serif">
+<text x="24" y="39" fill="#182e42" font-size="24" font-weight="700">Spark partition and shuffle comparison</text>
+<text x="24" y="75" fill="#345872" font-size="14" font-weight="700">1 REQUESTED PARTITION</text>
+<rect x="24" y="88" width="194" height="88" rx="11" fill="#ffffff" stroke="#a8becf"/><text x="38" y="116" fill="#182e42" font-size="16" font-weight="700">Scan and filter</text><text x="38" y="139" fill="#345872" font-size="13" font-weight="400">Eligible facility records</text>
+<rect x="280" y="88" width="239" height="88" rx="11" fill="#ffffff" stroke="#a8becf"/><text x="294" y="116" fill="#182e42" font-size="16" font-weight="700">Gather rows</text><text x="294" y="139" fill="#345872" font-size="13" font-weight="400">SinglePartition exchange</text>
+<rect x="581" y="88" width="237" height="88" rx="11" fill="#deeee7" stroke="#a8becf"/><text x="595" y="116" fill="#182e42" font-size="16" font-weight="700">Group by state</text><text x="595" y="139" fill="#345872" font-size="13" font-weight="400">Final facility counts</text>
+<path d="M225 132H271" fill="none" stroke="#345872" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M526 132H573" fill="none" stroke="#345872" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="24" y="218" fill="#345872" font-size="14" font-weight="700">8 REQUESTED PARTITIONS</text>
+<rect x="24" y="231" width="194" height="88" rx="11" fill="#ffffff" stroke="#a8becf"/><text x="38" y="259" fill="#182e42" font-size="16" font-weight="700">Scan and filter</text><text x="38" y="282" fill="#345872" font-size="13" font-weight="400">Eligible facility records</text>
+<rect x="243" y="231" width="189" height="88" rx="11" fill="#ffffff" stroke="#a8becf"/><text x="257" y="259" fill="#182e42" font-size="16" font-weight="700">Redistribute rows</text><text x="257" y="282" fill="#345872" font-size="13" font-weight="400">Round-robin exchange</text>
+<rect x="456" y="231" width="182" height="88" rx="11" fill="#ffffff" stroke="#a8becf"/><text x="470" y="259" fill="#182e42" font-size="16" font-weight="700">Partial counts</text><text x="470" y="282" fill="#345872" font-size="13" font-weight="400">Count within partitions</text>
+<rect x="662" y="231" width="180" height="88" rx="11" fill="#ffffff" stroke="#a8becf"/><text x="676" y="259" fill="#182e42" font-size="16" font-weight="700">Shuffle by state</text><text x="676" y="282" fill="#345872" font-size="13" font-weight="400">Hash state codes</text>
+<rect x="866" y="231" width="190" height="88" rx="11" fill="#deeee7" stroke="#a8becf"/><text x="880" y="259" fill="#182e42" font-size="16" font-weight="700">Merge counts</text><text x="880" y="282" fill="#345872" font-size="13" font-weight="400">Final facility counts</text>
+<path d="M222 275H236" fill="none" stroke="#345872" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M436 275H449" fill="none" stroke="#345872" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M642 275H655" fill="none" stroke="#345872" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M846 275H859" fill="none" stroke="#345872" stroke-width="2" marker-end="url(#arrow)"/>
+</g>
+</svg>
