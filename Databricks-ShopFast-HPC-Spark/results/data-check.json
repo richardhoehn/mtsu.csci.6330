@@ -1,0 +1,11 @@
+{
+  "raw_rows": 10200000,
+  "stores": 500,
+  "unique_sales": 10000000,
+  "unique_ids": 10000000,
+  "silver_cents": 101007532917,
+  "late_sales": 100000,
+  "gold_rows": 336000,
+  "gold_sales": 10000000,
+  "gold_cents": 101007532917
+}

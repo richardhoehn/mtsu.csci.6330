@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="1152" viewBox="0 0 1152 1152" role="img" aria-labelledby="title desc">
+<title id="title">ShopFast production data flow</title>
+<desc id="desc">Six sources publish to Kafka, which feeds separate fraud, live dashboard, and Bronze ingestion branches. Bronze is processed into canonical Silver and exact Gold with a SQL serving layer.</desc>
+<defs><marker id="head" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#52738a"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#17334a}.title{font-size:31px;font-weight:700}.node{font-size:18px;font-weight:700}.body{font-size:15px;fill:#395971}.edge{font-size:15px;fill:#395971;paint-order:stroke;stroke:#f5f8fa;stroke-width:9px;stroke-linejoin:round}.label{font-size:15px;font-weight:700;letter-spacing:1px}.arrow{stroke:#52738a;fill:none;stroke-width:2.4;marker-end:url(#head)}</style>
+<rect width="1152" height="1152" rx="14" fill="#f5f8fa"/>
+<text x="28" y="43" class="title">ShopFast production architecture</text>
+<text x="29" y="67" class="body">Holiday design rates and per-hop latency allocations. Rates describe the offered load.</text>
+<text x="29" y="105" class="label">SOURCE ADAPTERS AND DURABLE STORE OUTBOX</text>
+<rect x="29" y="121" width="170" height="90" rx="8" fill="#fff" stroke="#acc1ce"/>
+<text x="40" y="145" class="node">POS</text>
+<text x="40" y="167" class="body">1,000/s · 32 MB/s</text>
+<text x="40" y="186" class="body">store + register</text>
+<path d="M114 211v45" class="arrow"/>
+<rect x="214" y="121" width="170" height="90" rx="8" fill="#fff" stroke="#acc1ce"/>
+<text x="225" y="145" class="node">Auth</text>
+<text x="225" y="167" class="body">1,200/s · 1.20 MB/s</text>
+<text x="225" y="186" class="body">processor token</text>
+<path d="M299 211v45" class="arrow"/>
+<rect x="399" y="121" width="170" height="90" rx="8" fill="#fff" stroke="#acc1ce"/>
+<text x="410" y="145" class="node">Traffic</text>
+<text x="410" y="167" class="body">2,000/s · 1.00 MB/s</text>
+<text x="410" y="186" class="body">store + sensor</text>
+<path d="M484 211v45" class="arrow"/>
+<rect x="584" y="121" width="170" height="90" rx="8" fill="#fff" stroke="#acc1ce"/>
+<text x="595" y="145" class="node">Workforce</text>
+<text x="595" y="167" class="body">50/s · 0.05 MB/s</text>
+<text x="595" y="186" class="body">store + worker</text>
+<path d="M669 211v45" class="arrow"/>
+<rect x="769" y="121" width="170" height="90" rx="8" fill="#fff" stroke="#acc1ce"/>
+<text x="780" y="145" class="node">Vendor</text>
+<text x="780" y="167" class="body">200/s · 0.40 MB/s</text>
+<text x="780" y="186" class="body">vendor + line</text>
+<path d="M854 211v45" class="arrow"/>
+<rect x="954" y="121" width="170" height="90" rx="8" fill="#fff" stroke="#acc1ce"/>
+<text x="965" y="145" class="node">Reference</text>
+<text x="965" y="167" class="body">10/s · 0.01 MB/s</text>
+<text x="965" y="186" class="body">entity ID</text>
+<path d="M1039 211v45" class="arrow"/>
+<text x="580" y="242" class="edge" text-anchor="middle">Store ingress target 0.4 s  •  Authorization path target 0.15 s</text>
+<rect x="29" y="256" width="1095" height="98" rx="8" fill="#e8f3f7" stroke="#acc1ce"/>
+<text x="40" y="280" class="node">Kafka durable log</text>
+<text x="40" y="302" class="body">4,460 events/s · 34.66 MB/s  |  POS 64 · Auth 8 · Traffic 16 · Workforce 4 · Vendor 4 · Reference 2 partitions</text>
+<text x="40" y="321" class="body">RF 3 · acks=all · min ISR 2 · 7-day retention  |  Normal publish allocation 0.25 s · Fraud allocation 0.15 s</text>
+<path d="M157 354v72" class="arrow"/>
+<text x="157" y="388" class="edge" text-anchor="middle">1,200/s · 1.20 MB/s</text>
+<path d="M440 354v72" class="arrow"/>
+<text x="440" y="388" class="edge" text-anchor="middle">3,050/s · 33.05 MB/s</text>
+<path d="M723 354v72" class="arrow"/>
+<text x="723" y="388" class="edge" text-anchor="middle">4,460/s · 34.66 MB/s</text>
+<rect x="29" y="427" width="258" height="111" rx="8" fill="#fff5e7" stroke="#acc1ce"/>
+<text x="40" y="451" class="node">Kafka Streams fraud</text>
+<text x="40" y="473" class="body">Token-keyed rules + dedup</text>
+<text x="40" y="492" class="body">2,400 events/s assumed</text>
+<text x="40" y="511" class="body">0.35 s processing allocation</text>
+<rect x="311" y="427" width="258" height="111" rx="8" fill="#e7f1f8" stroke="#acc1ce"/>
+<text x="322" y="451" class="node">Spark dashboard stream</text>
+<text x="322" y="473" class="body">1 s trigger · salted store windows</text>
+<text x="322" y="492" class="body">6,000 events/s assumed</text>
+<text x="322" y="511" class="body">1.2 s processing allocation</text>
+<rect x="593" y="427" width="258" height="111" rx="8" fill="#e7f1f8" stroke="#acc1ce"/>
+<text x="604" y="451" class="node">Spark Bronze ingest</text>
+<text x="604" y="473" class="body">Offsets + raw tokenized payload</text>
+<text x="604" y="492" class="body">12,800 events/s and 64 MB/s</text>
+<text x="604" y="511" class="body">≤10 s internal freshness</text>
+<rect x="874" y="427" width="250" height="111" rx="8" fill="#f1f5f6" stroke="#acc1ce"/>
+<text x="885" y="451" class="node">Control and monitoring</text>
+<text x="885" y="473" class="body">Schema registry · checkpoints</text>
+<text x="885" y="492" class="body">Unity Catalog · lineage · ACLs</text>
+<text x="885" y="511" class="body">Lag, latency and reconciliation</text>
+<path d="M157 538v80" class="arrow"/>
+<text x="157" y="582" class="edge" text-anchor="middle">≤12 alerts/s · 0.25 s</text>
+<path d="M440 538v80" class="arrow"/>
+<text x="440" y="582" class="edge" text-anchor="middle">≤500 updates/s · 0.55 s</text>
+<path d="M723 538v80" class="arrow"/>
+<text x="723" y="582" class="edge" text-anchor="middle">4,460/s · ≤10 s</text>
+<rect x="29" y="619" width="258" height="108" rx="8" fill="#fff5e7" stroke="#acc1ce"/>
+<text x="40" y="643" class="node">Alerts topic + relay</text>
+<text x="40" y="665" class="body">Transactional Kafka output</text>
+<text x="40" y="684" class="body">Idempotent alert_id on delivery</text>
+<text x="40" y="703" class="body">End-to-end allocation 0.90 s</text>
+<rect x="311" y="619" width="258" height="108" rx="8" fill="#e5f3ec" stroke="#acc1ce"/>
+<text x="322" y="643" class="node">Provisional store cache</text>
+<text x="322" y="665" class="body">Versioned store/window upserts</text>
+<text x="322" y="684" class="body">UI refresh budget 0.8 s</text>
+<text x="322" y="703" class="body">End-to-end allocation 4.2 s</text>
+<rect x="593" y="619" width="258" height="108" rx="8" fill="#e7f1f8" stroke="#acc1ce"/>
+<text x="604" y="643" class="node">Bronze Delta</text>
+<text x="604" y="665" class="body">Immutable offsets and payloads</text>
+<text x="604" y="684" class="body">Day layout · retained 2 years</text>
+<text x="604" y="703" class="body">Replay source for late events</text>
+<path d="M723 727v77" class="arrow"/>
+<text x="723" y="768" class="edge" text-anchor="middle">up to 4,460/s · 60 s poll</text>
+<rect x="593" y="805" width="531" height="108" rx="8" fill="#e7f1f8" stroke="#acc1ce"/>
+<text x="604" y="829" class="node">Silver canonical state and reconciliation</text>
+<text x="604" y="851" class="body">Corrected fact keys · valid schemas · quarantined conflicts</text>
+<text x="604" y="870" class="body">Vendor 200/s → 800/s budget · recompute affected Gold keys</text>
+<text x="604" y="889" class="body">After arrival 60 s poll + 6 min work + 30 s publish</text>
+<path d="M723 913v72" class="arrow"/>
+<text x="723" y="950" class="edge" text-anchor="middle">≤500 window keys/s* · 30 s publish</text>
+<rect x="311" y="985" width="813" height="90" rx="8" fill="#e5f3ec" stroke="#acc1ce"/>
+<text x="322" y="1009" class="node">Gold Delta and Databricks SQL</text>
+<text x="322" y="1031" class="body">Exact store/15-minute and finance/day views · liquid clustering on date, store</text>
+<text x="322" y="1050" class="body">90-day scan target ≤2.0 s + query overhead ≤1.0 s · finance closes on complete source manifests</text>
+<path d="M593 859h-94" class="arrow"/>
+<text x="547" y="845" class="edge" text-anchor="middle">exceptions</text>
+<rect x="311" y="811" width="185" height="90" rx="8" fill="#fff5e7" stroke="#acc1ce"/>
+<text x="322" y="835" class="node">Quarantine</text>
+<text x="322" y="857" class="body">Offsets + reason codes</text>
+<text x="322" y="876" class="body">Target ≤60 s to route</text>
+<path d="M311 1023h-32V710h25" class="arrow"/>
+<text x="30" y="953" class="edge">Gold correction to cache</text>
+<text x="30" y="975" class="edge">≤500 keys/s · ≤30 s refresh</text>
+<text x="30" y="1102" class="body">* Design allowance for changed store-window keys. Bulk replay and finance backfill use a separate queue.</text>
+<text x="30" y="1126" class="body">Published Gold corrections refresh the provisional cache by version. The full CPU, storage and SLA assumptions are in the report.</text>
+</svg>

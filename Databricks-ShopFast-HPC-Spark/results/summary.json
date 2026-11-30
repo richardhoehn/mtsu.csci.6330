@@ -1,0 +1,206 @@
+{
+  "E1": [
+    {
+      "cores": 1,
+      "seconds": 12.8203,
+      "sales": 10000000,
+      "speedup": 1.0,
+      "efficiency": 1.0,
+      "karp_flatt": null,
+      "amdahl": 1.0,
+      "gustafson": 1.0
+    },
+    {
+      "cores": 2,
+      "seconds": 7.2206,
+      "sales": 10000000,
+      "speedup": 1.7755172700329611,
+      "efficiency": 0.8877586350164806,
+      "karp_flatt": 0.1264322987761597,
+      "amdahl": 1.7857142857142856,
+      "gustafson": 1.88
+    },
+    {
+      "cores": 4,
+      "seconds": 4.0221,
+      "sales": 10000000,
+      "speedup": 3.1874642599637006,
+      "efficiency": 0.7968660649909252,
+      "karp_flatt": 0.08497201053537484,
+      "amdahl": 2.9411764705882355,
+      "gustafson": 3.64
+    },
+    {
+      "cores": 8,
+      "seconds": 2.7529500000000002,
+      "sales": 10000000,
+      "speedup": 4.656931655133583,
+      "efficiency": 0.5821164568916979,
+      "karp_flatt": 0.1025527595186652,
+      "amdahl": 4.347826086956522,
+      "gustafson": 7.16
+    }
+  ],
+  "E2": [
+    {
+      "cores": 1,
+      "seconds": 2.8997,
+      "sales": 1250000,
+      "seconds_per_core": 2.8997,
+      "weak_efficiency": 1.0
+    },
+    {
+      "cores": 2,
+      "seconds": 2.391,
+      "sales": 2500000,
+      "seconds_per_core": 1.1955,
+      "weak_efficiency": 1.2127561689669595
+    },
+    {
+      "cores": 4,
+      "seconds": 2.83705,
+      "sales": 5000000,
+      "seconds_per_core": 0.7092625,
+      "weak_efficiency": 1.022082797271814
+    },
+    {
+      "cores": 8,
+      "seconds": 2.7529500000000002,
+      "sales": 10000000,
+      "seconds_per_core": 0.34411875000000003,
+      "weak_efficiency": 1.0533064530776077
+    }
+  ],
+  "E3": [
+    {
+      "partitions": 16,
+      "seconds": 1.8071,
+      "tasks": 49
+    },
+    {
+      "partitions": 64,
+      "seconds": 2.7529500000000002,
+      "tasks": 145
+    },
+    {
+      "partitions": 200,
+      "seconds": 7.0059,
+      "tasks": 417
+    },
+    {
+      "partitions": 2000,
+      "seconds": 68.6057,
+      "tasks": 4017
+    }
+  ],
+  "E4": [
+    {
+      "experiment": "E4",
+      "cores": 8,
+      "partitions": 64,
+      "trial": 1,
+      "variant": "unsalted",
+      "group": "E4-unsalted-64-1",
+      "seconds": 2.6863,
+      "sales_count": 10000000,
+      "sales_cents": 101007532917,
+      "gold_rows": 336000,
+      "stage_id": 33,
+      "nonempty_tasks": 64,
+      "shuffle_records": 10000000,
+      "max_task_ms": 157,
+      "median_task_ms": 30.5,
+      "max_task_shuffle_records": 423896
+    },
+    {
+      "experiment": "E4",
+      "cores": 8,
+      "partitions": 64,
+      "trial": 1,
+      "variant": "salted",
+      "group": "E4-salted-64-1",
+      "seconds": 3.0096,
+      "sales_count": 10000000,
+      "sales_cents": 101007532917,
+      "gold_rows": 336000,
+      "stage_id": 38,
+      "nonempty_tasks": 64,
+      "shuffle_records": 10000000,
+      "max_task_ms": 152,
+      "median_task_ms": 58.0,
+      "max_task_shuffle_records": 308287
+    }
+  ],
+  "E5": [
+    {
+      "rate": 2000,
+      "max_seconds": 0.566,
+      "median_seconds": 0.415,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 10000,
+      "max_seconds": 0.392,
+      "median_seconds": 0.388,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 50000,
+      "max_seconds": 0.453,
+      "median_seconds": 0.402,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 125000,
+      "max_seconds": 0.421,
+      "median_seconds": 0.406,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 250000,
+      "max_seconds": 0.716,
+      "median_seconds": 0.559,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 500000,
+      "max_seconds": 0.636,
+      "median_seconds": 0.618,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 1000000,
+      "max_seconds": 0.773,
+      "median_seconds": 0.752,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 2000000,
+      "max_seconds": 1.15,
+      "median_seconds": 1.057,
+      "kept_up": true,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 4000000,
+      "max_seconds": 2.113,
+      "median_seconds": 1.814,
+      "kept_up": false,
+      "trigger_seconds": 2
+    },
+    {
+      "rate": 8000000,
+      "max_seconds": 3.52,
+      "median_seconds": 3.093,
+      "kept_up": false,
+      "trigger_seconds": 2
+    }
+  ]
+}
