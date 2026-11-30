@@ -1,0 +1,17 @@
+{
+  "input_rows": 32311,
+  "out_of_scope_rows": 320,
+  "rows_excluded_by_analysis_rule": 11,
+  "failed_in_scope_rows": 0,
+  "successful_in_scope_rows": 31980,
+  "distinct_successful_cells": 31980,
+  "expected_cells": 31980,
+  "duplicate_cells_across_configurations": 0,
+  "missing_cells": 0,
+  "matched_timing_rows": 31980,
+  "successful_rows_outside_matched_analysis": 0,
+  "matched_repetitions": 7995,
+  "matched_scenarios": 1599,
+  "route_or_profit_conflicts_within_trials": 0,
+  "profit_conflicts_across_repetitions_or_configurations": 0
+}

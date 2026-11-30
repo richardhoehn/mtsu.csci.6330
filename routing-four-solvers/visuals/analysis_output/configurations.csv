@@ -1,0 +1,8 @@
+experiment_key,host,cpu_model,affinity_cpus,python,workers,split_depth,start_method,runner_sha,thread_environment
+5509e591f37f26b72a39,c5.hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-9820X CPU @ 3.30GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}
+5509e591f37f26b72a39,c8.hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-9820X CPU @ 3.30GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}
+74303d5cb93987b5ca1b,c2.Hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-10900X CPU @ 3.70GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}
+5509e591f37f26b72a39,c6.hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-9820X CPU @ 3.30GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}
+74303d5cb93987b5ca1b,c1.hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-10900X CPU @ 3.70GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}
+5509e591f37f26b72a39,c7.hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-9820X CPU @ 3.30GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}
+74303d5cb93987b5ca1b,c3.hamilton.cs.mtsu.edu,Intel(R) Core(TM) i9-10900X CPU @ 3.70GHz,16,3.13.14,16,2,spawn,7b2521a11b90217337bbc096afcda1eccc2ad3b51a6848637bec5aea36bc40c1,{}

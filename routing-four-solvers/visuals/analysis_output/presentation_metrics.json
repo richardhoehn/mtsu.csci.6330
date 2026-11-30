@@ -1,0 +1,466 @@
+{
+  "series": [
+    {
+      "stops": 5,
+      "model": "Cooperative",
+      "seconds": 0.18391265261918302,
+      "nodes": 213.44,
+      "seeds": 100
+    },
+    {
+      "stops": 5,
+      "model": "Parallel",
+      "seconds": 0.17418771959841248,
+      "nodes": 326.0,
+      "seeds": 100
+    },
+    {
+      "stops": 5,
+      "model": "ParallelLocalBB",
+      "seconds": 0.17533287907019254,
+      "nodes": 307.49,
+      "seeds": 100
+    },
+    {
+      "stops": 5,
+      "model": "Sequential",
+      "seconds": 0.001392277311533639,
+      "nodes": 326.0,
+      "seeds": 100
+    },
+    {
+      "stops": 6,
+      "model": "Cooperative",
+      "seconds": 0.18394401207566258,
+      "nodes": 857.18,
+      "seeds": 100
+    },
+    {
+      "stops": 6,
+      "model": "Parallel",
+      "seconds": 0.17451002124696965,
+      "nodes": 1957.0,
+      "seeds": 100
+    },
+    {
+      "stops": 6,
+      "model": "ParallelLocalBB",
+      "seconds": 0.17591521436348553,
+      "nodes": 1580.6,
+      "seeds": 100
+    },
+    {
+      "stops": 6,
+      "model": "Sequential",
+      "seconds": 0.0069669843837618295,
+      "nodes": 1957.0,
+      "seeds": 100
+    },
+    {
+      "stops": 7,
+      "model": "Cooperative",
+      "seconds": 0.18852141099050637,
+      "nodes": 3574.86,
+      "seeds": 100
+    },
+    {
+      "stops": 7,
+      "model": "Parallel",
+      "seconds": 0.18158774076029655,
+      "nodes": 13700.0,
+      "seeds": 100
+    },
+    {
+      "stops": 7,
+      "model": "ParallelLocalBB",
+      "seconds": 0.1848369054868817,
+      "nodes": 8563.75,
+      "seeds": 100
+    },
+    {
+      "stops": 7,
+      "model": "Sequential",
+      "seconds": 0.04616204546764488,
+      "nodes": 13700.0,
+      "seeds": 100
+    },
+    {
+      "stops": 8,
+      "model": "Cooperative",
+      "seconds": 0.2014264544844627,
+      "nodes": 15094.39,
+      "seeds": 100
+    },
+    {
+      "stops": 8,
+      "model": "Parallel",
+      "seconds": 0.22298660460859535,
+      "nodes": 108575.86,
+      "seeds": 100
+    },
+    {
+      "stops": 8,
+      "model": "ParallelLocalBB",
+      "seconds": 0.2208923795074224,
+      "nodes": 45522.43,
+      "seeds": 100
+    },
+    {
+      "stops": 8,
+      "model": "Sequential",
+      "seconds": 0.3498918651230633,
+      "nodes": 108575.86,
+      "seeds": 100
+    },
+    {
+      "stops": 9,
+      "model": "Cooperative",
+      "seconds": 0.2622324843145907,
+      "nodes": 68441.44,
+      "seeds": 100
+    },
+    {
+      "stops": 9,
+      "model": "Parallel",
+      "seconds": 0.535594686344266,
+      "nodes": 824635.1,
+      "seeds": 100
+    },
+    {
+      "stops": 9,
+      "model": "ParallelLocalBB",
+      "seconds": 0.41988614719361067,
+      "nodes": 245572.54,
+      "seeds": 100
+    },
+    {
+      "stops": 9,
+      "model": "Sequential",
+      "seconds": 2.6640182404778896,
+      "nodes": 824635.1,
+      "seeds": 100
+    },
+    {
+      "stops": 10,
+      "model": "Cooperative",
+      "seconds": 0.513393924832344,
+      "nodes": 286701.95,
+      "seeds": 100
+    },
+    {
+      "stops": 10,
+      "model": "Parallel",
+      "seconds": 1.7459642608650028,
+      "nodes": 3465262.64,
+      "seeds": 100
+    },
+    {
+      "stops": 10,
+      "model": "ParallelLocalBB",
+      "seconds": 1.0630286107584834,
+      "nodes": 926951.7,
+      "seeds": 100
+    },
+    {
+      "stops": 10,
+      "model": "Sequential",
+      "seconds": 11.523079739809036,
+      "nodes": 3465262.64,
+      "seeds": 100
+    },
+    {
+      "stops": 11,
+      "model": "Cooperative",
+      "seconds": 1.1938548264466227,
+      "nodes": 903695.37,
+      "seeds": 100
+    },
+    {
+      "stops": 11,
+      "model": "Parallel",
+      "seconds": 5.015473628211766,
+      "nodes": 10105562.86,
+      "seeds": 100
+    },
+    {
+      "stops": 11,
+      "model": "ParallelLocalBB",
+      "seconds": 2.333676482923329,
+      "nodes": 2324886.06,
+      "seeds": 100
+    },
+    {
+      "stops": 11,
+      "model": "Sequential",
+      "seconds": 35.05509063966572,
+      "nodes": 10105562.86,
+      "seeds": 100
+    },
+    {
+      "stops": 12,
+      "model": "Cooperative",
+      "seconds": 1.6069393160194159,
+      "nodes": 1377514.86,
+      "seeds": 100
+    },
+    {
+      "stops": 12,
+      "model": "Parallel",
+      "seconds": 6.0586535227485,
+      "nodes": 11374879.1,
+      "seeds": 100
+    },
+    {
+      "stops": 12,
+      "model": "ParallelLocalBB",
+      "seconds": 2.1568166792578993,
+      "nodes": 2212256.57,
+      "seeds": 100
+    },
+    {
+      "stops": 12,
+      "model": "Sequential",
+      "seconds": 42.18742559295148,
+      "nodes": 11374879.1,
+      "seeds": 100
+    },
+    {
+      "stops": 13,
+      "model": "Cooperative",
+      "seconds": 2.3212836902961134,
+      "nodes": 1988568.19,
+      "seeds": 100
+    },
+    {
+      "stops": 13,
+      "model": "Parallel",
+      "seconds": 11.125805873684586,
+      "nodes": 19877554.74,
+      "seeds": 100
+    },
+    {
+      "stops": 13,
+      "model": "ParallelLocalBB",
+      "seconds": 3.0347204050421714,
+      "nodes": 3139090.37,
+      "seeds": 100
+    },
+    {
+      "stops": 13,
+      "model": "Sequential",
+      "seconds": 78.34090319154784,
+      "nodes": 19877554.74,
+      "seeds": 100
+    },
+    {
+      "stops": 14,
+      "model": "Cooperative",
+      "seconds": 1.7567698899284006,
+      "nodes": 1394007.09,
+      "seeds": 100
+    },
+    {
+      "stops": 14,
+      "model": "Parallel",
+      "seconds": 11.596463675424456,
+      "nodes": 19147311.64,
+      "seeds": 100
+    },
+    {
+      "stops": 14,
+      "model": "ParallelLocalBB",
+      "seconds": 2.416601506918669,
+      "nodes": 2405285.57,
+      "seeds": 100
+    },
+    {
+      "stops": 14,
+      "model": "Sequential",
+      "seconds": 79.25943561688065,
+      "nodes": 19147311.64,
+      "seeds": 100
+    },
+    {
+      "stops": 15,
+      "model": "Cooperative",
+      "seconds": 1.8479739491455256,
+      "nodes": 1507603.28,
+      "seeds": 100
+    },
+    {
+      "stops": 15,
+      "model": "Parallel",
+      "seconds": 18.272322129942477,
+      "nodes": 29089726.48,
+      "seeds": 100
+    },
+    {
+      "stops": 15,
+      "model": "ParallelLocalBB",
+      "seconds": 2.780641754735261,
+      "nodes": 2949981.81,
+      "seeds": 100
+    },
+    {
+      "stops": 15,
+      "model": "Sequential",
+      "seconds": 126.62757084237411,
+      "nodes": 29089726.48,
+      "seeds": 100
+    },
+    {
+      "stops": 16,
+      "model": "Cooperative",
+      "seconds": 1.1940374539606273,
+      "nodes": 935511.77,
+      "seeds": 100
+    },
+    {
+      "stops": 16,
+      "model": "Parallel",
+      "seconds": 13.340488218348474,
+      "nodes": 19937036.72,
+      "seeds": 100
+    },
+    {
+      "stops": 16,
+      "model": "ParallelLocalBB",
+      "seconds": 1.9220386340096594,
+      "nodes": 2020513.63,
+      "seeds": 100
+    },
+    {
+      "stops": 16,
+      "model": "Sequential",
+      "seconds": 90.51552427263931,
+      "nodes": 19937036.72,
+      "seeds": 100
+    },
+    {
+      "stops": 17,
+      "model": "Cooperative",
+      "seconds": 1.9600088775809854,
+      "nodes": 1727492.92,
+      "seeds": 100
+    },
+    {
+      "stops": 17,
+      "model": "Parallel",
+      "seconds": 25.575098409773783,
+      "nodes": 36286400.42,
+      "seeds": 100
+    },
+    {
+      "stops": 17,
+      "model": "ParallelLocalBB",
+      "seconds": 3.208684172378853,
+      "nodes": 3401844.87,
+      "seeds": 100
+    },
+    {
+      "stops": 17,
+      "model": "Sequential",
+      "seconds": 164.427861499805,
+      "nodes": 36286400.42,
+      "seeds": 100
+    },
+    {
+      "stops": 18,
+      "model": "Cooperative",
+      "seconds": 0.7363789612613618,
+      "nodes": 455647.86,
+      "seeds": 100
+    },
+    {
+      "stops": 18,
+      "model": "Parallel",
+      "seconds": 7.069539966098964,
+      "nodes": 8891362.02,
+      "seeds": 100
+    },
+    {
+      "stops": 18,
+      "model": "ParallelLocalBB",
+      "seconds": 1.1578146332874895,
+      "nodes": 1011177.45,
+      "seeds": 100
+    },
+    {
+      "stops": 18,
+      "model": "Sequential",
+      "seconds": 45.283700524177405,
+      "nodes": 8891362.02,
+      "seeds": 100
+    },
+    {
+      "stops": 19,
+      "model": "Cooperative",
+      "seconds": 0.7922258044965566,
+      "nodes": 474511.03,
+      "seeds": 100
+    },
+    {
+      "stops": 19,
+      "model": "Parallel",
+      "seconds": 6.9032312786765395,
+      "nodes": 7916498.66,
+      "seeds": 100
+    },
+    {
+      "stops": 19,
+      "model": "ParallelLocalBB",
+      "seconds": 1.156722013913095,
+      "nodes": 946585.08,
+      "seeds": 100
+    },
+    {
+      "stops": 19,
+      "model": "Sequential",
+      "seconds": 42.83865113500506,
+      "nodes": 7916498.66,
+      "seeds": 100
+    },
+    {
+      "stops": 20,
+      "model": "Cooperative",
+      "seconds": 0.6215046029351652,
+      "nodes": 321961.5,
+      "seeds": 100
+    },
+    {
+      "stops": 20,
+      "model": "Parallel",
+      "seconds": 4.754347051307559,
+      "nodes": 5014597.25,
+      "seeds": 100
+    },
+    {
+      "stops": 20,
+      "model": "ParallelLocalBB",
+      "seconds": 0.9000991664640605,
+      "nodes": 670544.72,
+      "seeds": 100
+    },
+    {
+      "stops": 20,
+      "model": "Sequential",
+      "seconds": 28.6575585090369,
+      "nodes": 5014597.25,
+      "seeds": 100
+    }
+  ],
+  "repetitions": 7997,
+  "coverage": {
+    "5509e591f37f26b72a39": 930,
+    "74303d5cb93987b5ca1b": 670
+  },
+  "outlier": {
+    "seconds": 9682.346425974742,
+    "nodes": 2244675866,
+    "mean": 164.427861499805,
+    "median": 27.935816504061222,
+    "without_seed": 68.2872699394521,
+    "n_seeds": 100,
+    "matched_repetitions": 2
+  }
+}
